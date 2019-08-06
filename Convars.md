@@ -31,6 +31,6 @@ How long are BLU players frozen on round start. (seconds)
 
 How many seconds to reduce from the round time when a BLU player is killed by a RED player. 0 = Disabled.
 
-**sm_has_blu_ratio**
+**sm_has_blu_ratio** (Int)
 
 BLU Player ratio.
