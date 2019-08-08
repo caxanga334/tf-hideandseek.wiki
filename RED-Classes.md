@@ -35,4 +35,4 @@ Silent Killer: No attack noise from backstabs
 
 Upon a successful backstab against a human target, you rapidly disguise as your victim
 
--75% slower cloak regen, +40% cloak consume rate, +1 second blink time, silent uncloak, no cloak meter from ammo boxes when invisible, -50% cloak meter from ammo boxes
+-75% slower cloak regen, +40% cloak consume rate, +1 second blink time, silent uncloak, no cloak meter from ammo boxes when invisible, -20% cloak meter from ammo boxes
